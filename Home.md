@@ -1,1 +1,1 @@
-Welcome to the Reading-Time wiki! By: MOHAMMED ISRAIL
+Welcome to the Reading-Time wiki!
